@@ -1,0 +1,72 @@
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.code-workspace
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env/
+*.egg
+
+# Node (not used for pack; keep out if experimented locally)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+package.json
+
+# Env / secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+.secrets/
+
+# Local / scratch
+*.log
+*.tmp
+*.temp
+.cache/
+tmp/
+temp/
+.local/
+*.bak
+*.orig
+
+# Archives accidentally dropped in-tree
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z

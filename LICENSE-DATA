@@ -1,0 +1,19 @@
+Creative Commons Attribution 4.0 International
+
+Copyright (c) 2026 Daniel E. Smith and contributors
+
+The data files in this repository (including but not limited to `data/*.json`,
+`dist/*.json`, and derived GeoJSON) are licensed under CC BY 4.0.
+
+You are free to share and adapt the material for any purpose, even commercially,
+under the following terms:
+
+  Attribution — You must give appropriate credit, provide a link to the license,
+  and indicate if changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Upstream agency datasets remain subject to their own licences (e.g. Queensland
+Government open data, Brisbane City Council Open Data, Queensland Rail published
+tables, Transport for NSW State Roads Vertical Clearances CC BY 4.0). Cite those
+sources when redistributing. This pack does not replace physical roadside signage.
