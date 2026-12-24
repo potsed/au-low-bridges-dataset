@@ -13,6 +13,8 @@ import re
 import sys
 from pathlib import Path
 
+from attributions import ATTRIBUTIONS
+
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_TRUCKIE = Path(__file__).resolve().parents[2] / "truckie"
 RETRIEVED = "2026-11-23"
@@ -351,6 +353,9 @@ def build(truckie: Path) -> tuple[dict, list[dict], dict]:
             "Low-only: ≤4.6 m, or Queensland Rail published underbridge restrictions. "
             "Passage: OK to drive over a low bridge deck; not OK to drive under when clearance conflicts."
         ),
+        "attributions": [
+            row for row in ATTRIBUTIONS if row["id"] != "tfnsw-state-roads-vertical-clearances"
+        ],
     }
     pack_doc = {"manifest": manifest, "bridges": bridges}
     return pack_doc, truckie_array(bridges), to_geojson(bridges)

@@ -13,7 +13,34 @@ under the following terms:
 
 Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Upstream agency datasets remain subject to their own licences (e.g. Queensland
-Government open data, Brisbane City Council Open Data, Queensland Rail published
-tables, Transport for NSW State Roads Vertical Clearances CC BY 4.0). Cite those
-sources when redistributing. This pack does not replace physical roadside signage.
+Changes were made to the source dataset.
+
+Upstream notices:
+
+Structure clearances - Queensland
+© State of Queensland (Transport and Main Roads), 2025
+Creative Commons Attribution 3.0
+https://www.data.qld.gov.au/dataset/structure-clearances-queensland
+https://creativecommons.org/licenses/by/3.0/au/
+
+Road height restrictions — Brisbane City Council
+© Brisbane City Council 2021
+CC BY 4.0
+The low clearance height restrictions information given is correct and current to the best of our knowledge, but we do not guarantee accuracy.
+Brisbane City Council does not guarantee that the information posted is always current or correct.
+https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/
+https://creativecommons.org/licenses/by/4.0/
+
+Low rail bridges in South East Queensland
+Copyright of all materials presented on Queensland Rail websites including source codes, content and artwork, except for material produced by others and reproduced with permission, is vested in Queensland Rail.
+https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges
+https://www.queenslandrail.com.au/aboutus/legal/copyright
+
+NSW State Roads Vertical Clearances
+© State of New South Wales (Transport for NSW)
+Creative Commons Attribution 4.0
+The NSW State Roads Vertical Clearances dataset available on or from this website is intended as a general reference source and provided for information purposes only. Information, data and advice on this website is provided on the basis that site users are responsible for assessing the relevance and accuracy of its content. We make no representations, express or implied, as to the accuracy, currency or usefulness of the content of, or data available, on this site. Transport for NSW and the NSW Government accept no liability to any person for the information, data or advice (or the use of such information, data or advice) which is provided on this website or incorporated into it by reference.
+https://opendata.transport.nsw.gov.au/dataset/nsw-state-roads-vertical-clearances
+https://creativecommons.org/licenses/by/4.0/
+
+This pack does not replace physical roadside signage.

@@ -18,6 +18,7 @@ from export_from_truckie import (
     to_geojson,
     truckie_array,
 )
+from attributions import ATTRIBUTIONS
 from nsw_tfnsw import NSW_DOWNLOAD_URL, NSW_RETRIEVED_AT, load_nsw_low_rows
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -84,6 +85,7 @@ def manifest_for(bridges: list[dict]) -> dict:
             "Low-only: ≤4.6 m, or Queensland Rail published underbridge restrictions. "
             "Passage: OK to drive over a low bridge deck; not OK to drive under when clearance conflicts."
         ),
+        "attributions": ATTRIBUTIONS,
     }
 
 
