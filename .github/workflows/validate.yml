@@ -1,0 +1,23 @@
+name: Validate pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests (schema / seed invariants)
+        run: python3 -m unittest discover -s tests -v
+      - name: Require canonical JSON artifacts
+        run: |
+          test -f data/bridges.json
+          test -f data/pack.json
+          test -f data/manifest.json
+          python3 -c "import json; b=json.load(open('data/bridges.json')); assert len(b)>=1; assert 'source' in b[0]; assert 'clearanceHeightM' in b[0]"

@@ -1,0 +1,4805 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.973926,
+          -27.504806
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b0004-18",
+        "name": "Walter Taylor Bridge - Southbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": null,
+        "roadOver": null,
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B0004 - 18",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.029668,
+          -27.472879
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-gbm-tree1-200354656",
+        "name": "Left lane - Trees over Alice Street - Southwest",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": null,
+        "roadOver": null,
+        "clearanceHeightM": 3.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "GBM-TREE1-200354656",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.033716,
+          -27.461994
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-t0900b-329",
+        "name": "Ivory Street Tunnel Entry - Northeast",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": null,
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "T0900B - 329",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.035433,
+          -27.459628
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-t0900b-330",
+        "name": "Ivory Street Tunnel Entry - Southbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": null,
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "T0900B - 330",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.027284,
+          -27.46672
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b2960-94",
+        "name": "Adelaide Street under Pedestrian Bridge - Southwest",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Adelaide Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B2960 - 94",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.026728,
+          -27.467068
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b2970-95",
+        "name": "Adelaide Street under Pedestrian Bridge - Northeast",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Adelaide Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B2970 - 95",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.976501,
+          -27.500146
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-indooroopilly-allwood-street",
+        "name": "Allwood Street (Indooroopilly)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Allwood Street",
+        "roadOver": null,
+        "clearanceHeightM": 2.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Indooroopilly/Allwood Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.974923,
+          -27.227837
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-dakabin-alma-road",
+        "name": "Alma Road (Dakabin)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Alma Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Dakabin/Alma Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.350009,
+          -28.013382
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-nerang-ancona-street",
+        "name": "Ancona Street (Nerang)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Ancona Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Nerang/Ancona Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.027418,
+          -27.491828
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-dutton-park-annerley-road",
+        "name": "Annerley Road (Dutton Park)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Annerley Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Dutton Park/Annerley Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.95573,
+          -26.630643
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-nambour-arundell-avenue",
+        "name": "Arundell Avenue (Nambour)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Arundell Avenue",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Nambour/Arundell Avenue",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.064722,
+          -27.430716
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-ascot-ascot-subway",
+        "name": "Ascot Subway (Ascot)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Ascot Subway",
+        "roadOver": null,
+        "clearanceHeightM": 3.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Ascot/Ascot Subway",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.962169,
+          -26.658831
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-woombye-back-woombye-road-blackall-street",
+        "name": "Back Woombye Road / Blackall Street (Woombye)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Back Woombye Road / Blackall Street",
+        "roadOver": null,
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Woombye/Back Woombye Road / Blackall Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.791006,
+          -27.609224
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-booval-bergin-street",
+        "name": "Bergin Street (Booval)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Bergin Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Booval/Bergin Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.960579,
+          -26.623075
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-nambour-blackall-terrace",
+        "name": "Blackall Terrace (Nambour)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Blackall Terrace",
+        "roadOver": null,
+        "clearanceHeightM": 3.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Nambour/Blackall Terrace",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.010163,
+          -27.467232
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-milton-boomerang-street",
+        "name": "Boomerang Street (Milton)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Boomerang Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Milton/Boomerang Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.9729,
+          -27.509428
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-chelmer-bridge-street",
+        "name": "Bridge Street (Chelmer)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Bridge Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Chelmer/Bridge Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.763694,
+          -26.305362
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-traveston-brigadoon-to-tandur-traveston-road",
+        "name": "Brigadoon to Tandur Traveston Road (Traveston)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Brigadoon to Tandur Traveston Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Traveston/Brigadoon to Tandur Traveston Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.960201,
+          -26.614043
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-nambour-brockhurst-road",
+        "name": "Brockhurst Road (Nambour)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Brockhurst Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Nambour/Brockhurst Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.661582,
+          -25.54469
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8121",
+        "name": "Central Road Overbridge",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Bruce Highway (Gympie - Maryborough)",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8121",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.661948,
+          -25.528547
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8122",
+        "name": "Eatonvale Road Overbridge",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Bruce Highway (Gympie - Maryborough)",
+        "roadOver": null,
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8122",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.028036,
+          -17.544539
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-7751",
+        "name": "Centenary Bridge",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Bruce Highway (Ingham - Innisfail)",
+        "roadOver": "Innisfail - Japoon Road",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-7751",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.508068,
+          -23.371435
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-645",
+        "name": "Victoria Parade Overpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Bruce Highway (Rockhampton - St Lawrence)",
+        "roadOver": null,
+        "clearanceHeightM": 3.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-645",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.166954,
+          -27.441021
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-wynnum-burke-street",
+        "name": "Burke Street (Wynnum)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Burke Street",
+        "roadOver": null,
+        "clearanceHeightM": 2.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Wynnum/Burke Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.812101,
+          -27.60755
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-bundamba-byrne-street",
+        "name": "Byrne Street (Bundamba)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Byrne Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Bundamba/Byrne Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.727775,
+          -16.914466
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-21509",
+        "name": "Mcmanus Street O'Pass (Sth Bound)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Cairns Western Arterial Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-21509",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.000807,
+          -27.472071
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-milton-camford-street",
+        "name": "Camford Street (Milton)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Camford Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Milton/Camford Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.693317,
+          -16.834685
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8708",
+        "name": "Catanna Road Overpass S/B",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Captain Cook Highway (Cairns - Mossman)",
+        "roadOver": null,
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8708",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.955039,
+          -26.93869
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beerburrum-caves-road",
+        "name": "Caves Road (Beerburrum)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Caves Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beerburrum/Caves Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.941612,
+          -27.546929
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8597",
+        "name": "Dandenong/Glen Ross R/About Overpass (North West Bridge)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Centenary Motorway (Ellen Grove - Toowong)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8597",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.941443,
+          -27.547884
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8598",
+        "name": "Dandenong/Glen Ross R/About Overpass (South West Bridge)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Centenary Motorway (Ellen Grove - Toowong)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8598",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.962947,
+          -27.50644
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8602",
+        "name": "Witton Road Underpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Centenary Motorway (Ellen Grove - Toowong)",
+        "roadOver": null,
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8602",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.212253,
+          -27.492987
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-birkdale-charles-street",
+        "name": "Charles Street (Birkdale)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Charles Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Birkdale/Charles Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.972822,
+          -27.513509
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-chelmer-chelmer-street",
+        "name": "Chelmer Street (Chelmer)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Chelmer Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Chelmer/Chelmer Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.899626,
+          -27.608345
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-goodna-church-street",
+        "name": "Church Street (Goodna)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Church Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Goodna/Church Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.168832,
+          -27.443741
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-wynnum-colina-street-berrima-street",
+        "name": "Colina Street / Berrima Street (Wynnum)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Colina Street / Berrima Street",
+        "roadOver": null,
+        "clearanceHeightM": 1.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Wynnum/Colina Street / Berrima Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.09534,
+          -27.617421
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-trinder-park-compton-road",
+        "name": "Compton Road (Trinder Park)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Compton Road",
+        "roadOver": null,
+        "clearanceHeightM": 5.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Trinder Park/Compton Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.015782,
+          -27.465055
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-brisbane-city-countess-street",
+        "name": "Countess Street (Brisbane City)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Countess Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Brisbane City/Countess Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.007417,
+          -27.468143
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-milton-cribb-street",
+        "name": "Cribb Street (Milton)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Cribb Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Milton/Cribb Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.060592,
+          -27.48227
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-norman-park-crown-street",
+        "name": "Crown Street (Norman Park)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Crown Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Norman Park/Crown Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.997819,
+          -27.47484
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-auchenflower-cue-street",
+        "name": "Cue Street (Auchenflower)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Cue Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Auchenflower/Cue Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.019744,
+          -27.473362
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b0002-213",
+        "name": "Cultural Centre Tunnel under Victoria Bridge - Northbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Cultural Centre Tunnel",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B0002 - 213",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.828882,
+          -27.609708
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8457",
+        "name": "Whitwood Road Underpass W B",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Cunningham Highway (Ipswich - Warwick)",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8457",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.903669,
+          -27.609191
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-42936",
+        "name": "Ipswich/Logan Interchange (Bridge 10)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Cunningham Highway (Ipswich Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-42936",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.240946,
+          -23.868927
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-22865",
+        "name": "Kmart-Kin Kora Underpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Dawson Highway (Gladstone - Biloela)",
+        "roadOver": null,
+        "clearanceHeightM": 2.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-22865",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.028897,
+          -27.50607
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-yeronga-denham-street",
+        "name": "Denham Street (Yeronga)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Denham Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Yeronga/Denham Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.048112,
+          -27.49411
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-coorparoo-deshon-street-main-avenue",
+        "name": "Deshon Street / Main Avenue (Coorparoo)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Deshon Street / Main Avenue",
+        "roadOver": null,
+        "clearanceHeightM": 4.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Coorparoo/Deshon Street / Main Avenue",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.996288,
+          -27.478485
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-auchenflower-dixon-street",
+        "name": "Dixon Street (Auchenflower)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Dixon Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Auchenflower/Dixon Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.738642,
+          -27.614499
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-wulkuraka-dixon-street-grace-street",
+        "name": "Dixon Street / Grace Street (Wulkuraka)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Dixon Street / Grace Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Wulkuraka/Dixon Street / Grace Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.979812,
+          -27.541553
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-corinda-dunlop-terrace",
+        "name": "Dunlop Terrace (Corinda)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Dunlop Terrace",
+        "roadOver": null,
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Corinda/Dunlop Terrace",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.059309,
+          -27.410933
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-45358",
+        "name": "Br402 - Sangate Rd & East-West Arterial Rd I/Sect",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "East-West Arterial Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-45358",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.063322,
+          -27.411802
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8623",
+        "name": "Widdop Street Underpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "East-West Arterial Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8623",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.226664,
+          -27.736997
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beenleigh-elderslie-road",
+        "name": "Elderslie Road (Beenleigh)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Elderslie Road",
+        "roadOver": null,
+        "clearanceHeightM": 5.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beenleigh/Elderslie Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.847884,
+          -27.594805
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-riverview-endeavour-road",
+        "name": "Endeavour Road (Riverview)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Endeavour Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Riverview/Endeavour Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.021442,
+          -27.479397
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-south-brisbane-ernest-street",
+        "name": "Ernest Street (South Brisbane)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Ernest Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-South Brisbane/Ernest Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.955149,
+          -27.086317
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-caboolture-esme-avenue",
+        "name": "Esme Avenue (Caboolture)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Esme Avenue",
+        "roadOver": null,
+        "clearanceHeightM": 4.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Caboolture/Esme Avenue",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.031949,
+          -27.449492
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-exhibition-grounds-exhibition-bridge",
+        "name": "Exhibition Bridge (Exhibition Grounds)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Exhibition Bridge",
+        "roadOver": null,
+        "clearanceHeightM": 3.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Exhibition Grounds/Exhibition Bridge",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.017611,
+          -27.473853
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-south-brisbane-fish-lane",
+        "name": "Fish Lane (South Brisbane)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Fish Lane",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-South Brisbane/Fish Lane",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.958886,
+          -26.562395
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-yandina-fleming-street",
+        "name": "Fleming Street (Yandina)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Fleming Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Yandina/Fleming Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.103598,
+          -27.58062
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-58757",
+        "name": "Gateway Over Sth East Bwy Underpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Gateway Motorway (Eight Mile Plains - Nudgee)",
+        "roadOver": "South East Busway (Woolloongabba - Springwood)",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-58757",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.740865,
+          -27.614586
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-wulkuraka-gladstone-road",
+        "name": "Gladstone Road (Wulkuraka)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Gladstone Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Wulkuraka/Gladstone Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0203,
+          -27.477699
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-south-brisbane-glenelg-street",
+        "name": "Glenelg Street (South Brisbane)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Glenelg Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-South Brisbane/Glenelg Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.257364,
+          -27.776625
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-ormeau-goldmine-road",
+        "name": "Goldmine Road (Ormeau)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Goldmine Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Ormeau/Goldmine Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.016086,
+          -27.301697
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8572",
+        "name": "Pine River Overflow (Northbound)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Gympie Arterial Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8572",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.011697,
+          -27.331487
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8575",
+        "name": "Linkfield Road Overpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Gympie Arterial Road",
+        "roadOver": "Linkfield Connection Road",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8575",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.011705,
+          -27.461107
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b0949-53",
+        "name": "Hale Street Service Road under Pedestrian Bridge - Southbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Hale Street Service Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B0949 - 53",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.229325,
+          -27.492866
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-wellington-point-hardy-road-and-badgen-road",
+        "name": "Hardy Road and Badgen Road (Wellington Point)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Hardy Road and Badgen Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Wellington Point/Hardy Road and Badgen Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.956988,
+          -26.727714
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-eudlo-highlands-road",
+        "name": "Highlands Road (Eudlo)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Highlands Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Eudlo/Highlands Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.188674,
+          -27.467312
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-lota-hindes-street",
+        "name": "Hindes Street (Lota)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Hindes Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Lota/Hindes Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.378084,
+          -27.877714
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-113",
+        "name": "Coombabah Creek",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Hope Island Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-113",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.761626,
+          -26.296908
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-traveston-hoskins-road",
+        "name": "Hoskins Road (Traveston)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Hoskins Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Traveston/Hoskins Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.784444,
+          -26.321116
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-traveston-howe-road",
+        "name": "Howe Road (Traveston)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Howe Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Traveston/Howe Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.94548,
+          -27.014156
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-elimbah-jacks-lane",
+        "name": "Jacks Lane (Elimbah)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Jacks Lane",
+        "roadOver": null,
+        "clearanceHeightM": 4.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Elimbah/Jacks Lane",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.824975,
+          -26.338767
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-cooran-james-street",
+        "name": "James Street (Cooran)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "James Street",
+        "roadOver": null,
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Cooran/James Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.642342,
+          -27.620758
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-thagoona-kavanagh-road",
+        "name": "Kavanagh Road (Thagoona)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Kavanagh Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Thagoona/Kavanagh Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.976507,
+          -27.498264
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-indooroopilly-keating-street",
+        "name": "Keating Street (Indooroopilly)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Keating Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Indooroopilly/Keating Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.979198,
+          -27.546068
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-corinda-keble-street-allan-terrace",
+        "name": "Keble Street / Allan Terrace (Corinda)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Keble Street / Allan Terrace",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Corinda/Keble Street / Allan Terrace",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.958524,
+          -26.868332
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beerwah-kello-road",
+        "name": "Kello Road (Beerwah)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Kello Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beerwah/Kello Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.035757,
+          -27.461616
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b0001-14",
+        "name": "Kerbside Lane under Bradfield Highway/Story Bridge - Southbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Kerbside Lane",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B0001 - 14",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0358746,
+          -27.4682221
+        ]
+      },
+      "properties": {
+        "id": "qld-story-bridge-sample",
+        "name": "Story Bridge (sample)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Kerbside Lane (Bradfield Highway / Story Bridge)",
+        "roadOver": "Story Bridge deck",
+        "clearanceHeightM": 3.8,
+        "passage": "both",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B0001 - 13",
+        "clearanceProvider": null,
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.903399,
+          -27.608823
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-goodna-layard-street",
+        "name": "Layard Street (Goodna)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Layard Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Goodna/Layard Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.979824,
+          -27.275896
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-lawnton-leis-parade",
+        "name": "Leis Parade (Lawnton)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Leis Parade",
+        "roadOver": null,
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Lawnton/Leis Parade",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.958744,
+          -27.14689
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-burpengary-lindsay-road",
+        "name": "Lindsay Road (Burpengary)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Lindsay Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Burpengary/Lindsay Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.192856,
+          -27.71474
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beenleigh-logan-river-road",
+        "name": "Logan River Road (Beenleigh)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Logan River Road",
+        "roadOver": null,
+        "clearanceHeightM": 5.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beenleigh/Logan River Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.041318,
+          -27.496294
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-buranda-logan-road",
+        "name": "Logan Road (Buranda)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Logan Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Buranda/Logan Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.977652,
+          -27.524449
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-graceville-long-street",
+        "name": "Long Street (Graceville)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Long Street",
+        "roadOver": null,
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Graceville/Long Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.945514,
+          -27.013528
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-elimbah-lynch-road-rose-creek-road",
+        "name": "Lynch Road / Rose Creek Road (Elimbah)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Lynch Road / Rose Creek Road",
+        "roadOver": null,
+        "clearanceHeightM": 5.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Elimbah/Lynch Road / Rose Creek Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.22087,
+          -27.727844
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beenleigh-macpherson-road-albert-river",
+        "name": "Macpherson Road (Albert River) (Beenleigh)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Macpherson Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beenleigh/Macpherson Road (Albert River)",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.035767,
+          -27.473676
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b1790-71",
+        "name": "Main Street under Shafston Avenue - Southbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Main Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B1790 - 71",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.216058,
+          -27.722951
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beenleigh-main-street",
+        "name": "Main Street (Beenleigh)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Main Street",
+        "roadOver": null,
+        "clearanceHeightM": 5.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beenleigh/Main Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.959823,
+          -26.68483
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-palmwoods-margaret-street-woombye-palmwoods-road",
+        "name": "Margaret Street / Woombye Palmwoods Road (Palmwoods)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Margaret Street / Woombye Palmwoods Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Palmwoods/Margaret Street / Woombye Palmwoods Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.205171,
+          -27.717974
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beenleigh-market-place-drive",
+        "name": "Market Place Drive (Beenleigh)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Market Place Drive",
+        "roadOver": null,
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beenleigh/Market Place Drive",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.763538,
+          -27.613203
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-ipswich-marsden-parade",
+        "name": "Marsden Parade (Ipswich)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Marsden Parade",
+        "roadOver": null,
+        "clearanceHeightM": 4.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Ipswich/Marsden Parade",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.017888,
+          -27.47424
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-south-brisbane-melbourne-street",
+        "name": "Melbourne Street (South Brisbane)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Melbourne Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-South Brisbane/Melbourne Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.977257,
+          -27.493064
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b1690-67",
+        "name": "Moggill Road under Rokeby Terrace - Northeast",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Moggill Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B1690 - 67",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.990316,
+          -27.313099
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-strathpine-mott-street",
+        "name": "Mott Street (Strathpine)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Mott Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Strathpine/Mott Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.012061,
+          -27.541517
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-rocklea-muriel-avenue",
+        "name": "Muriel Avenue (Rocklea)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Muriel Avenue",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Rocklea/Muriel Avenue",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.962598,
+          -26.759536
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-mooloolah-neill-road-eudlo-road",
+        "name": "Neill Road / Eudlo Road (Mooloolah)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Neill Road / Eudlo Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Mooloolah/Neill Road / Eudlo Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.953007,
+          -28.578038
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-25190",
+        "name": "Taggart Road Overpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "New England Highway (Warwick - Wallangarra)",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-25190",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.968819,
+          -28.49167
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-542",
+        "name": "Mccosker Road Overpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "New England Highway (Warwick - Wallangarra)",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-542",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.953366,
+          -27.176492
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-narangba-new-settlement-road",
+        "name": "New Settlement Road (Narangba)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "New Settlement Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Narangba/New Settlement Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.957455,
+          -26.550982
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-yandina-ninderry-road",
+        "name": "Ninderry Road (Yandina)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Ninderry Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Yandina/Ninderry Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.815535,
+          -19.269061
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-7652",
+        "name": "Tom Aikens Overpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "North Ward Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-7652",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.982155,
+          -27.536844
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-corinda-oxley-road",
+        "name": "Oxley Road (Corinda)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Oxley Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Corinda/Oxley Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.195055,
+          -27.695782
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-14",
+        "name": "Logan River  (Southbound)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pacific Highway (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-14",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.195313,
+          -27.697073
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-15",
+        "name": "Logan River (Northbound)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pacific Highway (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-15",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.216813,
+          -27.722642
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-23083",
+        "name": "Main Street Overpass (Pacific Mwy N B)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pacific Highway (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-23083",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.217269,
+          -27.722556
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-23087",
+        "name": "Main Street Overpass (Pacific Mwy S B)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pacific Highway (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-23087",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.332819,
+          -27.925744
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-24215",
+        "name": "Pacific Hwy/Gold Coast Hwy Underpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pacific Highway (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-24215",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.121311,
+          -27.610169
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-78682",
+        "name": "Pac Mwy Nb Over Springwood Rd (Br04)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pacific Highway (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-78682",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.13815,
+          -27.637783
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8436",
+        "name": "Paradise Road Underpass (Southbound)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pacific Highway (Pacific Motorway)",
+        "roadOver": "Springwood Connection Road",
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8436",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.003979,
+          -27.469331
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-milton-park-road",
+        "name": "Park Road (Milton)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Park Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Milton/Park Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.020273,
+          -27.515364
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-yeronga-park-road",
+        "name": "Park Road (Yeronga)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Park Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Yeronga/Park Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.016289,
+          -27.472808
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-south-brisbane-peel-street",
+        "name": "Peel Street (South Brisbane)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Peel Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-South Brisbane/Peel Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.98372,
+          -27.417975
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-gaythorne-pickering-street",
+        "name": "Pickering Street (Gaythorne)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pickering Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Gaythorne/Pickering Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.173392,
+          -27.448612
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-wynnum-pine-street",
+        "name": "Pine Street (Wynnum)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Pine Street",
+        "roadOver": null,
+        "clearanceHeightM": 2.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Wynnum/Pine Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.959232,
+          -26.62431
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-nambour-price-street",
+        "name": "Price Street (Nambour)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Price Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Nambour/Price Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.980073,
+          -27.535735
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-sherwood-quarry-road",
+        "name": "Quarry Road (Sherwood)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Quarry Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Sherwood/Quarry Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.012421,
+          -27.467608
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-milton-quay-street",
+        "name": "Quay Street (Milton)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Quay Street",
+        "roadOver": null,
+        "clearanceHeightM": 5.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Milton/Quay Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.065632,
+          -27.43098
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-ascot-racecourse-road",
+        "name": "Racecourse Road (Ascot)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Racecourse Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Ascot/Racecourse Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.316413,
+          -27.851638
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-coomera-railway-road",
+        "name": "Railway Road (Coomera)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Railway Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Coomera/Railway Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.020394,
+          -27.466053
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-brisbane-city-roma-street-subway-platform-3-4",
+        "name": "Roma Street Subway Platform 3/4 (Brisbane City)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Roma Street Subway Platform 3/4",
+        "roadOver": null,
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Brisbane City/Roma Street Subway Platform 3/4",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.956788,
+          -26.724676
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-eudlo-rosebed-street",
+        "name": "Rosebed Street (Eudlo)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Rosebed Street",
+        "roadOver": null,
+        "clearanceHeightM": 2.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Eudlo/Rosebed Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.954186,
+          -27.56567
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-darra-shamrock-road",
+        "name": "Shamrock Road (Darra)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Shamrock Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Darra/Shamrock Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.019241,
+          -27.49777
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b9808-122",
+        "name": "Sir William Macgregor Drive under Eleanor Schonell Bridge - Northbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Sir William Macgregor Drive",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B9808 - 122",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0210044,
+          -27.4724167
+        ]
+      },
+      "properties": {
+        "id": "qld-victoria-bridge-sample",
+        "name": "Victoria Bridge (sample)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road",
+        "roadOver": "Victoria Bridge deck",
+        "clearanceHeightM": 4.4,
+        "passage": "both",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B0002 - 298",
+        "clearanceProvider": null,
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.039436,
+          -27.497584
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-33121",
+        "name": "Cornwall St Off Ramp Over O'Keefe St",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-33121",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.034514,
+          -27.492909
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-41690",
+        "name": "Ipswich Road (N/B)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-41690",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.104754,
+          -27.5819
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-58766",
+        "name": "Onramp From Gwy To U12a Over Sth East Bwy",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": "South East Busway (Woolloongabba - Springwood)",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-58766",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.0349,
+          -27.492479
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8483",
+        "name": "Ipswich Road Overpass (Southbound)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8483",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.054293,
+          -27.523269
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8494",
+        "name": "Birdwood Road",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8494",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.066817,
+          -27.549955
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8504",
+        "name": "Klumpp Road (Pacific Mwy S. B.)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8504",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.067922,
+          -27.551656
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8506",
+        "name": "Mains Road",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8506",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.021018,
+          -27.470584
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8935",
+        "name": "Turbot Street Off Ramp (D) (W/B)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8935",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.021136,
+          -27.470225
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8936",
+        "name": "Ann Street On Ramp (B) (W/B)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8936",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.025981,
+          -27.476159
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8982",
+        "name": "Alice Street On Ramp (K) (S/B)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 3.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8982",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.025021,
+          -27.475286
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-8989",
+        "name": "Alice Street On Ramp To Pacific Mwy N. B. (I) (W/B)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "South-East Arterial Road (Pacific Motorway)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-8989",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.411246,
+          -28.017369
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-133",
+        "name": "Monaco Street",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Southport - Burleigh Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-133",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.255711,
+          -27.51199
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-ormiston-sturgeon-street",
+        "name": "Sturgeon Street (Ormiston)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Sturgeon Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Ormiston/Sturgeon Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.858486,
+          -26.366708
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-pomona-subway-avenue",
+        "name": "Subway Avenue (Pomona)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Subway Avenue",
+        "roadOver": null,
+        "clearanceHeightM": 2.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Pomona/Subway Avenue",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.106923,
+          -26.696554
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-943",
+        "name": "Karawatha Drive Underpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Sunshine Motorway (Tanawha - Mooloolaba)",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-943",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.994688,
+          -27.481798
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-toowong-sylvan-road",
+        "name": "Sylvan Road (Toowong)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Sylvan Road",
+        "roadOver": null,
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Toowong/Sylvan Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.022947,
+          -27.436008
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-wilston-sylvester-street",
+        "name": "Sylvester Street (Wilston)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Sylvester Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Wilston/Sylvester Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.758787,
+          -26.289906
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-tandur-tandur-road",
+        "name": "Tandur Road (Tandur)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Tandur Road",
+        "roadOver": null,
+        "clearanceHeightM": 5.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Tandur/Tandur Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.765783,
+          -26.312644
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-traveston-tandur-traveston-road",
+        "name": "Tandur Traveston Road (Traveston)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Tandur Traveston Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Traveston/Tandur Traveston Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.196227,
+          -27.488607
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-thorneside-thorneside-road",
+        "name": "Thorneside Road (Thorneside)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Thorneside Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Thorneside/Thorneside Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.021008,
+          -27.466369
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-brisbane-city-to-platform-10-from-roma-street-under-mains-tunnel",
+        "name": "To Platform 10 from Roma Street under Mains Tunnel (Brisbane City)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "To Platform 10 from Roma Street under Mains Tunnel",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Brisbane City/To Platform 10 from Roma Street under Mains Tunnel",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.967055,
+          -27.40404
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-oxford-park-towns-street",
+        "name": "Towns Street (Oxford Park)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Towns Street",
+        "roadOver": null,
+        "clearanceHeightM": 3.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Oxford Park/Towns Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.020122,
+          -27.550305
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b0801-46",
+        "name": "Tramore Street under Beaudesert Road - Eastbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Tramore Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B0801 - 46",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.022611,
+          -27.481129
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-south-brisbane-tribune-street",
+        "name": "Tribune Street (South Brisbane)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Tribune Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-South Brisbane/Tribune Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.251325,
+          -27.536243
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-33375",
+        "name": "Smithfield Underpass",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Warrego Highway (Ipswich - Toowoomba)",
+        "roadOver": null,
+        "clearanceHeightM": 3.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-33375",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.213199,
+          -27.551426
+        ]
+      },
+      "properties": {
+        "id": "qld-tmr-346",
+        "name": "Service Road C",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Warrego Highway (Ipswich - Toowoomba)",
+        "roadOver": null,
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "TMR-346",
+        "clearanceProvider": "tmr_structure_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "TMR Structure Clearances in Queensland",
+          "url": "https://www.data.qld.gov.au/dataset/structure-clearances-queensland",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.946116,
+          -27.569676
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-darra-warrender-street",
+        "name": "Warrender Street (Darra)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Warrender Street",
+        "roadOver": null,
+        "clearanceHeightM": 5.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Darra/Warrender Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.943764,
+          -27.610562
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-richlands-waterford-road",
+        "name": "Waterford Road (Richlands)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Waterford Road",
+        "roadOver": null,
+        "clearanceHeightM": 5.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Richlands/Waterford Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.106379,
+          -27.641284
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-woodridge-wembley-road",
+        "name": "Wembley Road (Woodridge)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Wembley Road",
+        "roadOver": null,
+        "clearanceHeightM": 5.0,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Woodridge/Wembley Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.026877,
+          -27.464879
+        ]
+      },
+      "properties": {
+        "id": "qld-bcc-b2070-82",
+        "name": "Wickham Terrace under Turbot Street - Northbound",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Wickham Terrace",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "B2070 - 82",
+        "clearanceProvider": "bcc_road_restrictions",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Brisbane City Council Open Data — Road height restrictions",
+          "url": "https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.951949,
+          -27.104996
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-morayfield-william-berry-drive-visentin-road-connection",
+        "name": "William Berry Drive / Visentin Road connection (Morayfield)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "William Berry Drive / Visentin Road connection",
+        "roadOver": null,
+        "clearanceHeightM": 2.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Morayfield/William Berry Drive / Visentin Road connection",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.080045,
+          -27.466998
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-cannon-hill-wynnum-road",
+        "name": "Wynnum Road (Cannon Hill)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Wynnum Road",
+        "roadOver": null,
+        "clearanceHeightM": 4.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Cannon Hill/Wynnum Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          152.950251,
+          -26.884433
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-glass-house-mountains-youngs-road",
+        "name": "Youngs Road (Glass House Mountains)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Youngs Road",
+        "roadOver": null,
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Glass House Mountains/Youngs Road",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.197593,
+          -27.717
+        ]
+      },
+      "properties": {
+        "id": "qld-qr-beenleigh-zander-street",
+        "name": "Zander Street (Beenleigh)",
+        "state": "QLD",
+        "lga": null,
+        "roadUnder": "Zander Street",
+        "roadOver": null,
+        "clearanceHeightM": 4.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "QR-SEQ-Beenleigh/Zander Street",
+        "clearanceProvider": "queensland_rail",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "Queensland Rail — Low rail bridges in South East Queensland",
+          "url": "https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges",
+          "retrievedAt": "2026-11-23"
+        }
+      }
+    }
+  ]
+}
