@@ -22,6 +22,7 @@ Thank you for helping fill Australia’s low-bridge data gap.
 
 ```bash
 python3 tools/build_pack.py --truckie /path/to/truckie --nsw-xlsx /path/to/official-tfnsw.xlsx
+python3 tools/build_pack.py --keep-existing --vic-json /path/to/height-clearances.json
 python3 -m unittest discover -s tests -v
 ```
 

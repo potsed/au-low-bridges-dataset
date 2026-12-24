@@ -19,6 +19,7 @@ QR_COPYRIGHT = (
     "and reproduced with permission, is vested in Queensland Rail."
 )
 TFNSW_COPYRIGHT = "© State of New South Wales (Transport for NSW)"
+VICROADS_COPYRIGHT = "Acknowledge VicRoads as the copyright owner."
 CHANGES = "Changes were made to the source dataset."
 
 
@@ -42,6 +43,7 @@ class AttributionTests(unittest.TestCase):
         self.assertIn("CC BY 4.0", text)
         self.assertIn(QR_COPYRIGHT, text)
         self.assertIn(TFNSW_COPYRIGHT, text)
+        self.assertIn(VICROADS_COPYRIGHT, text)
         self.assertIn("Creative Commons Attribution 4.0", text)
         self.assertIn("https://creativecommons.org/licenses/by/4.0/", text)
         self.assertIn(CHANGES, text)
@@ -53,6 +55,7 @@ class AttributionTests(unittest.TestCase):
         self.assertIn(BCC_COPYRIGHT, text)
         self.assertIn(QR_COPYRIGHT, text)
         self.assertIn(TFNSW_COPYRIGHT, text)
+        self.assertIn(VICROADS_COPYRIGHT, text)
         self.assertIn(CHANGES, text)
 
     def test_manifest_carries_required_attribution_records(self) -> None:
@@ -78,12 +81,22 @@ class AttributionTests(unittest.TestCase):
             by_id["tfnsw-state-roads-vertical-clearances"]["copyright"],
             TFNSW_COPYRIGHT,
         )
+        self.assertEqual(
+            by_id["vicroads-height-clearances"]["copyright"],
+            VICROADS_COPYRIGHT,
+        )
         for row in attributions:
             self.assertTrue(row["name"])
             self.assertTrue(row["license"])
             self.assertTrue(row["url"].startswith("http"))
             self.assertTrue(row["modified"])
-            self.assertEqual(row["changes"], CHANGES)
+            self.assertTrue(row["changes"])
+            if row["id"] != "vicroads-height-clearances":
+                self.assertEqual(row["changes"], CHANGES)
+        self.assertEqual(
+            by_id["vicroads-height-clearances"]["changes"],
+            "Records were reformatted into the pack schema. Clearance values were used as provided.",
+        )
 
 
 if __name__ == "__main__":

@@ -14,7 +14,7 @@ Repo: https://github.com/potsed/au-low-bridges-dataset
 - Start **AU-first / QLD seed**, honest about coverage gaps
 - Let Truckie (and anyone else) refresh from GitHub Release assets without inventing heights
 
-## Coverage (v0.2.0)
+## Coverage (v0.3.0)
 
 **Included**
 
@@ -23,10 +23,11 @@ Repo: https://github.com/potsed/au-low-bridges-dataset
 - Queensland Rail SEQ published underbridges (restricted underbridges, including QR 4.6–&lt;5.4 m band)
 - Curated BCC Story Bridge (3.8 m) and Victoria Bridge (4.4 m) under clearances
 - NSW TfNSW State Roads Vertical Clearances (≤ 4.6 m; CC BY 4.0)
+- VIC VicRoads / DTP Height Clearances (`HV_MIN` as published, ≤ 4.6 m)
 
 **Gaps (documented, not invented)**
 
-- Other states/territories — TBD (VIC, WA, SA, TAS, NT, ACT)
+- Other states/territories — TBD (WA, SA, TAS, NT, ACT)
 - NSW regional/local roads largely absent from the TfNSW State Roads file
 - [NHVR National Network Map](https://maps.nhvr.gov.au/) is authoritative for networks/routing layers but is **not** a downloadable national CSV of every low bridge
 - `lga` and `weightRestriction` are `null` in this seed (upstream extracts omit them)
@@ -73,7 +74,7 @@ JSON Schema: [`schema/bridge.schema.json`](schema/bridge.schema.json), pack wrap
 | `data/pack.json` | Manifest + bridges document |
 | `data/manifest.json` | Manifest only |
 | `data/bridges.geojson` | Same rows as GeoJSON FeatureCollection |
-| `dist/au-low-bridges-0.2.0.json` | Release-shaped copy of `bridges.json` |
+| `dist/au-low-bridges-0.3.0.json` | Release-shaped copy of `bridges.json` |
 
 ## Cite upstream sources
 
@@ -94,6 +95,8 @@ Always credit the agency dataset, not only this pack. Changes were made to the s
    © State of New South Wales (Transport for NSW)  
    Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/  
    The NSW State Roads Vertical Clearances dataset available on or from this website is intended as a general reference source and provided for information purposes only. Information, data and advice on this website is provided on the basis that site users are responsible for assessing the relevance and accuracy of its content. We make no representations, express or implied, as to the accuracy, currency or usefulness of the content of, or data available, on this site. Transport for NSW and the NSW Government accept no liability to any person for the information, data or advice (or the use of such information, data or advice) which is provided on this website or incorporated into it by reference.
+5. [Height Clearances](https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0) (retrieved 2026-12-24)  
+   Acknowledge VicRoads as the copyright owner.
 
 Pack licence for **data**: [CC BY 4.0](LICENSE-DATA). **Tooling** (`tools/`, tests): [MIT](LICENSE). Upstream licences still apply.
 
@@ -108,6 +111,7 @@ Pack licence for **data**: [CC BY 4.0](LICENSE-DATA). **Tooling** (`tools/`, tes
 ```bash
 python3 tools/export_from_truckie.py --truckie /path/to/truckie
 python3 tools/build_pack.py --truckie /path/to/truckie --nsw-xlsx /path/to/nsw-state-roads-vertical-clearances-october-2026.xlsx
+python3 tools/build_pack.py --keep-existing --vic-json /path/to/height-clearances.json
 python3 -m unittest discover -s tests -v
 ```
 

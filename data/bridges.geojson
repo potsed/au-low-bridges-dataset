@@ -9390,6 +9390,3006 @@
           "retrievedAt": "2026-11-23"
         }
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.95955,
+          -37.841982
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_1",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "ALBERT RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "1",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.993152,
+          -37.834008
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_2",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "ALEXANDRA AVE",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "2",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.973854,
+          -37.821664
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_229",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "ALEXANDRA AVE",
+        "roadOver": "LIGHTS",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "229",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.923161,
+          -37.777121
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_201",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "ASCOT VALE RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "201",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.05120951268023,
+          -37.7655887991021
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_46",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "ASHBY GROVE",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "46",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.045054,
+          -37.822413
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_202",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "AUBURN RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "202",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.039757,
+          -37.875494
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_29",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BALACLAVA RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "29",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.99386903,
+          -37.83020957
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_42",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BALMAIN STREET",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "42",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.0478,
+          -37.956949
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_5",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BAY RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "5",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.365102,
+          -37.90856
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_203",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BELGRAVE-GEMBROOK RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "203",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.12476400023354,
+          -38.01594759354812
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_228",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BOWEN PARKWAY",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "228",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.364801,
+          -38.182137
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_12",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BREAKWATER RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "12",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.983364,
+          -37.821402
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_204",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BRUNTON AVE",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "204",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.07847,
+          -37.848417
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_32",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "BURWOOD HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "32",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.993653,
+          -37.868794
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_6",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "CARLISLE ST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "6",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.954472,
+          -37.830735
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_8",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "CITY RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "8",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.981334,
+          -37.84517
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_243",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "COMMERCIAL RD",
+        "roadOver": "HELIPAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "243",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.381641,
+          -38.232729
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_244",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "COMMERCIAL RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "244",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.892357,
+          -37.557595
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_225",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "DAYLESFORD-BALLARAT RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "225",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.949231,
+          -37.829782
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_17",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "DOCKLANDS HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "17",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.945703,
+          -37.811792
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_205",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "DUDLEY ST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "205",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.99395687,
+          -37.82728044
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_43",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "DUNN STREET",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "43",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.916713,
+          -37.801713
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_206",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "DYNON RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "206",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.15553684934434,
+          -37.34334466415224
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_39",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "EAST STREET",
+        "roadOver": "Daylesford Spa Country Tourist Railway",
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "39",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.114765,
+          -37.818264
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_247",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "ELGAR RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "247",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.917798,
+          -37.783827
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_248",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "EPSOM RD",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "248",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.917575,
+          -37.783597
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_9",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "EPSOM RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "9",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.59507936441824,
+          -36.15936963567533
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_1232",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "Epsom Rd, Chiltern",
+        "roadOver": "BRIDGE",
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "1232",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.21362620057945,
+          -37.06641527592208
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_41",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "FOREST STREET",
+        "roadOver": "Victorian Goldfields Railway",
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "41",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.20720828,
+          -37.98845246
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_1242",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "Foster Street - Dandenong",
+        "roadOver": "BRIDGE",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "1242",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.035573,
+          -37.82145
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_10",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "GLENFERRIE RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "10",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.135266,
+          -37.025478
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_11",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "GOULBURN VALLEY HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "11",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.102799,
+          -37.911554
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_255",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "HAUGHTON RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "255",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.541156,
+          -37.015802
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_207",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "HEATHCOTE-KYNETON RD",
+        "roadOver": "GANTRY",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "207",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.988944,
+          -37.823698
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_219",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "HODDLE HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "219",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.988735,
+          -37.824794
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_23",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "HODDLE HWY",
+        "roadOver": "LIGHTS",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "23",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.11075,
+          -37.873213
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_13",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "HUNTINGDALE RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "13",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.103755,
+          -37.911647
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_257",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "HUNTINGDALE RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "257",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.533253,
+          -38.200073
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_28",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "HYLAND HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "28",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.192913,
+          -37.935736
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_258",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "JACKSONS RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "258",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.994284,
+          -37.799955
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_208",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "JOHNSTON ST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "208",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.979052,
+          -37.815976
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_14",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "JOLIMONT RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "14",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.793263,
+          -37.727752
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_277",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "KEILOR-DERRIMUT RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "277",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.05514,
+          -37.28651
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_45",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "KILMORE EAST ROAD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "45",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.957842,
+          -37.821003
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_209",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "KING ST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "209",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.778213,
+          -37.706767
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_259",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "KINGS RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "259",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.77833,
+          -37.706429
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_260",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "KINGS RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "260",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.20134999997643,
+          -37.071573000051416
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_40",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "LANGSLOW STREET",
+        "roadOver": "Victorian Goldfields Railway",
+        "clearanceHeightM": 3.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "40",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.45352,
+          -37.716219
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_210",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "LOCHEND RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "210",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.994664,
+          -38.306423
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_226",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MARINE RD",
+        "roadOver": "TUNNEL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "226",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.454679,
+          -37.714431
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_211",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MARLO RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "211",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.289798,
+          -36.757768
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_212",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MC IVOR HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "212",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.992214,
+          -37.779777
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_15",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MERRI PDE",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "15",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.215394,
+          -37.069423
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_16",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MIDLAND HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "16",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.335725,
+          -38.177934
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_213",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MOE-GLENGARRY RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "213",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.345025,
+          -38.174831
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_263",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MOE-GLENGARRY ROAD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "263",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.421246,
+          -38.24124
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_214",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MONASH WAY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "214",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.330208,
+          -37.775163
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_18",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MOOROOLBARK RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "18",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.916541,
+          -37.753765
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_19",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MT ALEXANDER RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "19",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.273443,
+          -37.800952
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_215",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MT DANDENONG RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "215",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.580509,
+          -37.453961
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_20",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MT MACEDON RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "20",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.20448285662397,
+          -37.80446183327601
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_290",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "MUMMUM MULLUM TUNNEL",
+        "roadOver": null,
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "290",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.083922,
+          -38.001153
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_216",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "NEPEAN HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "216",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.082335,
+          -37.992582
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_217",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "NEPEAN HWY",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "217",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.00364,
+          -37.899448
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_218",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "NORTH RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "218",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.640615,
+          -37.825656
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_3",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PAYNESVILLE RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 3.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "3",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.640839,
+          -37.825835
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_4",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PAYNESVILLE RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "4",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.89843617591384,
+          -37.806024395392136
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_1234",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PILGRIM ST.",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "1234",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.972537,
+          -37.835868
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_262",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PRINCES HWY EAST",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "262",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.11438,
+          -37.90606
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_22",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PRINCES HWY EAST SERVICE RD",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "22",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.208633,
+          -37.979482
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_288",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PRINCES HWY EAST SERVICE RD",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "288",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.93821,
+          -37.78896
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_25",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PRINCES HWY WEST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "25",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.929202,
+          -37.788117
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_26",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PRINCES HWY WEST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.7,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "26",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.744287,
+          -37.049125
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_220",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "PYRENEES HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "220",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.995108,
+          -37.785149
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_24",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "QUEENS PDE",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "24",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.110935042797,
+          -37.70730299989536
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_44",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "RAILWAY ROAD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "44",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.59404763558177,
+          -36.166081661494815
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_1233",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "Racecourse Rd, Chiltern",
+        "roadOver": "BRIDGE",
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "1233",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9090478284394,
+          -37.804276418176684
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_227",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "SIMS STREET",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "227",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.91071632062054,
+          -37.80092078464955
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_295",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "SIMS STREET",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "295",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.955176,
+          -37.821322
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_30",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "SPENCER ST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "30",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.82523,
+          -37.776662
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_221",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "ST ALBANS RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.5,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "221",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.211856,
+          -37.990998
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_7",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "STATE (LOWER DANDENONG/CHELTENHAM) HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.8,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "7",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.068422,
+          -37.981616
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_222",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "STRATFORD-MAFFRA RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "222",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.009186,
+          -37.802695
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_276",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "STUDLEY PARK RD",
+        "roadOver": "LIGHTS",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "276",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.900364,
+          -37.804012
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_21",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "SUNSHINE RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "21",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.99199,
+          -37.825
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_31",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "SWAN ST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.1,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "31",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.992623,
+          -37.809719
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_33",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "VICTORIA ST",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "33",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.319772,
+          -36.352236
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_27",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "WANGARATTA-YARRAWONGA RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "27",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.227204,
+          -37.816633
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_34",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "WANTIRNA RD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 3.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "34",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.091849,
+          -37.874224
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_35",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "WARRIGAL HWY",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "35",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.081777,
+          -37.87782
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_278",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "WAVERLEY RD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "278",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.306197,
+          -38.028938
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_299",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "WEBB STREET",
+        "roadOver": "OVERPASS",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "299",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.884258,
+          -37.824979
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_279",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "WEST GATE FWY",
+        "roadOver": "GANTRY",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "279",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.935638,
+          -37.752039
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_284",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "WESTERN LINK TOLLWAY",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.6,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "284",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.56749019,
+          -36.16232953
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_1231",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "Wenkes Rd, Chiltern",
+        "roadOver": "BRIDGE",
+        "clearanceHeightM": 2.9,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "1231",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.022093,
+          -37.826538
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_223",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "YARRA BLVD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.4,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "223",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.020996,
+          -37.831568
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_224",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "YARRA BLVD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "224",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.016876,
+          -37.825945
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_36",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "YARRA BLVD",
+        "roadOver": "RAIL",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "36",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.02439,
+          -37.833978
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_37",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "YARRA BLVD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 4.2,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "37",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.009176,
+          -37.802695
+        ]
+      },
+      "properties": {
+        "id": "VIC_DTP_HC_38",
+        "name": null,
+        "state": "VIC",
+        "lga": null,
+        "roadUnder": "YARRA BLVD",
+        "roadOver": "ROAD",
+        "clearanceHeightM": 3.3,
+        "passage": "under",
+        "clearanceStatus": "verified",
+        "clearanceSourceId": "38",
+        "clearanceProvider": "vic_dtp_height_clearances",
+        "weightRestriction": null,
+        "signageNote": "Physical roadside signs override this pack. Digital clearances can lag reality (e.g. after resurfacing).",
+        "source": {
+          "name": "VicRoads / DTP — Height Clearances",
+          "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+          "retrievedAt": "2026-12-24"
+        }
+      }
     }
   ]
 }

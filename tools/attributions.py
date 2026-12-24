@@ -65,4 +65,16 @@ ATTRIBUTIONS: list[dict[str, object]] = [
         "modified": True,
         "changes": CHANGES,
     },
+    {
+        "id": "vicroads-height-clearances",
+        "name": "Height Clearances",
+        "copyright": "Acknowledge VicRoads as the copyright owner.",
+        "license": "VicRoads copyright",
+        "url": (
+            "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/"
+            "Height_Clearances/FeatureServer/0"
+        ),
+        "modified": True,
+        "changes": "Records were reformatted into the pack schema. Clearance values were used as provided.",
+    },
 ]
