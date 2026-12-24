@@ -1,28 +1,34 @@
 {
   "region": "AU",
-  "version": "0.2.0",
-  "pack": "au-low-bridges-qld-nsw",
+  "version": "0.3.0",
+  "pack": "au-low-bridges-qld-nsw-vic",
   "lowOnly": true,
   "lowClearanceMaxM": 4.6,
   "retrievedAt": "2026-12-24",
-  "downloadUrl": "https://github.com/potsed/au-low-bridges-dataset/releases/download/v0.2.0/au-low-bridges-0.2.0.json",
+  "downloadUrl": "https://github.com/potsed/au-low-bridges-dataset/releases/download/v0.3.0/au-low-bridges-0.3.0.json",
   "coverage": {
     "included": [
       "QLD TMR Structure Clearances (≤4.6 m)",
       "QLD Brisbane City Council road-restrictions (≤4.6 m)",
       "Queensland Rail SEQ low / restricted underbridges (published clearances)",
       "Curated BCC Story Bridge (3.8 m) + Victoria Bridge (4.4 m) under clearances",
-      "NSW TfNSW State Roads Vertical Clearances (≤4.6 m, CC BY 4.0)"
+      "NSW TfNSW State Roads Vertical Clearances (≤4.6 m, CC BY 4.0)",
+      "VIC VicRoads / DTP Height Clearances (≤4.6 m, HV_MIN as published)"
     ],
     "gaps": [
-      "Other Australian states/territories — TBD (VIC, WA, SA, TAS, NT, ACT)",
+      "Other Australian states/territories — TBD (WA, SA, TAS, NT, ACT)",
       "NSW regional/local roads largely absent from the TfNSW State Roads file",
       "NHVR National Network Map is authoritative for networks but is not a downloadable national CSV of every low bridge",
       "LGA not populated (upstream extracts omit it — left null)",
       "Weight/load restrictions not in these sources (null unless a future source publishes them)",
       "TMR 4.6–<5.4 m non-QR rows excluded from low-only pack (not ≤4.6 m)",
       "QLD rows retrieved 2026-11-23; NSW rows retrieved 2026-12-24",
-      "Counts this build: QLD 160, NSW 153"
+      "Counts this build: QLD 160, NSW 153",
+      "Victorian records above 4.6 m stay out of this low-only pack",
+      "Victorian records with no official height stay out",
+      "Victorian records with no usable coordinates stay out",
+      "VIC rows retrieved 2026-12-24",
+      "Counts this build: VIC 100"
     ]
   },
   "clearancePolicy": "Use only published signed road vertical clearances. clearanceHeightM is required. Source (agency/dataset name + URL + retrievedAt) is required. Prefer null/unknown for roadUnder, roadOver, LGA, weightRestriction when not published — never invent. Physical roadside signs always override this pack. Low-only: ≤4.6 m, or Queensland Rail published underbridge restrictions. Passage: OK to drive over a low bridge deck; not OK to drive under when clearance conflicts.",
@@ -68,6 +74,15 @@
       "disclaimer": "The NSW State Roads Vertical Clearances dataset available on or from this website is intended as a general reference source and provided for information purposes only. Information, data and advice on this website is provided on the basis that site users are responsible for assessing the relevance and accuracy of its content. We make no representations, express or implied, as to the accuracy, currency or usefulness of the content of, or data available, on this site. Transport for NSW and the NSW Government accept no liability to any person for the information, data or advice (or the use of such information, data or advice) which is provided on this website or incorporated into it by reference.",
       "modified": true,
       "changes": "Changes were made to the source dataset."
+    },
+    {
+      "id": "vicroads-height-clearances",
+      "name": "Height Clearances",
+      "copyright": "Acknowledge VicRoads as the copyright owner.",
+      "license": "VicRoads copyright",
+      "url": "https://services2.arcgis.com/18ajPSI0b3ppsmMt/ArcGIS/rest/services/Height_Clearances/FeatureServer/0",
+      "modified": true,
+      "changes": "Records were reformatted into the pack schema. Clearance values were used as provided."
     }
   ]
 }

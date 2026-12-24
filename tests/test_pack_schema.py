@@ -49,6 +49,7 @@ class PackSchemaTests(unittest.TestCase):
         self.assertIn("gaps", m["coverage"])
         self.assertTrue(any("NHVR" in g for g in m["coverage"]["gaps"]))
         self.assertTrue(any("NSW" in item for item in m["coverage"]["included"]))
+        self.assertTrue(any("VIC" in item for item in m["coverage"]["included"]))
 
     def test_every_bridge_has_required_fields(self) -> None:
         for b in self.pack_doc["bridges"]:
@@ -92,11 +93,12 @@ class PackSchemaTests(unittest.TestCase):
         for b in self.pack_doc["bridges"]:
             self.assertIn(b["passage"], allowed)
 
-    def test_state_qld_or_nsw(self) -> None:
+    def test_state_qld_nsw_or_vic(self) -> None:
         states = {b["state"] for b in self.pack_doc["bridges"]}
-        self.assertTrue(states <= {"QLD", "NSW"})
+        self.assertTrue(states <= {"QLD", "NSW", "VIC"})
         self.assertIn("QLD", states)
         self.assertIn("NSW", states)
+        self.assertIn("VIC", states)
 
     def test_nsw_rows_cite_tfnsw(self) -> None:
         nsw = [b for b in self.pack_doc["bridges"] if b["state"] == "NSW"]
@@ -106,6 +108,22 @@ class PackSchemaTests(unittest.TestCase):
             self.assertEqual(b["clearanceProvider"], "nsw_tfnsw_vertical_clearances")
             self.assertIn("Transport for NSW", b["source"]["name"])
             self.assertLessEqual(float(b["clearanceHeightM"]), 4.6)
+
+    def test_vic_rows_cite_vicroads_and_keep_published_height(self) -> None:
+        vic = [b for b in self.pack_doc["bridges"] if b["state"] == "VIC"]
+        self.assertGreaterEqual(len(vic), 1)
+        for b in vic:
+            self.assertTrue(b["id"].startswith("VIC_DTP_HC_"))
+            self.assertEqual(b["clearanceProvider"], "vic_dtp_height_clearances")
+            self.assertIn("VicRoads", b["source"]["name"])
+            self.assertIn("DTP", b["source"]["name"])
+            self.assertLessEqual(float(b["clearanceHeightM"]), 4.6)
+
+    def test_existing_qld_nsw_row_count_unchanged_from_v020(self) -> None:
+        qld = [b for b in self.pack_doc["bridges"] if b["state"] == "QLD"]
+        nsw = [b for b in self.pack_doc["bridges"] if b["state"] == "NSW"]
+        self.assertEqual(len(qld), 160)
+        self.assertEqual(len(nsw), 153)
 
     def test_truckie_wire_array_mirrors_source_object(self) -> None:
         self.assertEqual(len(self.truckie_rows), len(self.pack_doc["bridges"]))
