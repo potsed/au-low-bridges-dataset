@@ -9,7 +9,7 @@
   "properties": {
     "manifest": {
       "type": "object",
-      "required": ["region", "version", "pack", "lowOnly", "retrievedAt", "coverage", "clearancePolicy"],
+      "required": ["region", "version", "pack", "lowOnly", "retrievedAt", "coverage", "clearancePolicy", "attributions"],
       "additionalProperties": false,
       "properties": {
         "region": { "type": "string", "const": "AU" },
@@ -47,6 +47,26 @@
         "downloadUrl": {
           "type": ["string", "null"],
           "description": "HTTPS URL for this pack JSON body when published as a release asset."
+        },
+        "attributions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["id", "name", "copyright", "license", "url", "modified", "changes"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "name": { "type": "string", "minLength": 1 },
+              "copyright": { "type": "string", "minLength": 1 },
+              "license": { "type": "string", "minLength": 1 },
+              "licenseUrl": { "type": "string", "minLength": 1 },
+              "url": { "type": "string", "minLength": 1 },
+              "modified": { "type": "boolean" },
+              "changes": { "type": "string", "minLength": 1 },
+              "disclaimer": { "type": "string", "minLength": 1 }
+            }
+          }
         }
       }
     },

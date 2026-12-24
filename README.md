@@ -77,12 +77,23 @@ JSON Schema: [`schema/bridge.schema.json`](schema/bridge.schema.json), pack wrap
 
 ## Cite upstream sources
 
-Always credit the agency dataset, not only this pack:
+Always credit the agency dataset, not only this pack. Changes were made to the source dataset.
 
-1. [TMR Structure Clearances in Queensland](https://www.data.qld.gov.au/dataset/structure-clearances-queensland) (retrieved 2026-11-23)
-2. [BCC Road height restrictions](https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/) (retrieved 2026-11-23)
-3. [Queensland Rail — Low rail bridges in South East Queensland](https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges) (retrieved 2026-11-23)
-4. [Transport for NSW — NSW State Roads Vertical Clearances](https://opendata.transport.nsw.gov.au/dataset/nsw-state-roads-vertical-clearances) (retrieved 2026-12-24; CC BY 4.0)
+1. [Structure clearances - Queensland](https://www.data.qld.gov.au/dataset/structure-clearances-queensland) (retrieved 2026-11-23)  
+   © State of Queensland (Transport and Main Roads), 2025  
+   Creative Commons Attribution 3.0 — https://creativecommons.org/licenses/by/3.0/au/
+2. [Road height restrictions — Brisbane City Council](https://data.brisbane.qld.gov.au/explore/dataset/road-restrictions/) (retrieved 2026-11-23)  
+   © Brisbane City Council 2021  
+   CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/  
+   The low clearance height restrictions information given is correct and current to the best of our knowledge, but we do not guarantee accuracy.  
+   Brisbane City Council does not guarantee that the information posted is always current or correct.
+3. [Low rail bridges in South East Queensland](https://www.queenslandrail.com.au/forcustomers/safetysecurity/railbridges) (retrieved 2026-11-23)  
+   Copyright of all materials presented on Queensland Rail websites including source codes, content and artwork, except for material produced by others and reproduced with permission, is vested in Queensland Rail.  
+   https://www.queenslandrail.com.au/aboutus/legal/copyright
+4. [NSW State Roads Vertical Clearances](https://opendata.transport.nsw.gov.au/dataset/nsw-state-roads-vertical-clearances) (retrieved 2026-12-24)  
+   © State of New South Wales (Transport for NSW)  
+   Creative Commons Attribution 4.0 — https://creativecommons.org/licenses/by/4.0/  
+   The NSW State Roads Vertical Clearances dataset available on or from this website is intended as a general reference source and provided for information purposes only. Information, data and advice on this website is provided on the basis that site users are responsible for assessing the relevance and accuracy of its content. We make no representations, express or implied, as to the accuracy, currency or usefulness of the content of, or data available, on this site. Transport for NSW and the NSW Government accept no liability to any person for the information, data or advice (or the use of such information, data or advice) which is provided on this website or incorporated into it by reference.
 
 Pack licence for **data**: [CC BY 4.0](LICENSE-DATA). **Tooling** (`tools/`, tests): [MIT](LICENSE). Upstream licences still apply.
 
